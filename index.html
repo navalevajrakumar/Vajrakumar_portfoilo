@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vajrakumar Navale | VMware Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- AMBIENT BACKGROUND -->
+<div class="bg-grid"></div>
+<div class="bg-scan"></div>
+<div class="bg-vignette"></div>
+<div id="particles"></div>
+
+<!-- TOOLTIP -->
+<div id="tt"><div class="ttt" id="ttt"></div><div class="ttb" id="ttb"></div></div>
+
+<!-- BOOT SCREEN -->
+<div id="boot">
+  <div style="font-size:10px;letter-spacing:3px;color:#002510;margin-bottom:8px;">VMWARE INFRASTRUCTURE PORTFOLIO SYSTEM — VJN-2025</div>
+  <div id="blines"></div>
+  <div class="bbar-w"><div class="bbar" id="bbar"></div></div>
+  <div id="bst" style="font-size:9px;letter-spacing:2px;color:#004520;margin-top:6px;"></div>
+</div>
+
+<!-- TOP NAV -->
+<nav id="nav">
+  <div class="nlogo">VAJRA<span>_</span>INFRA</div>
+  <div class="nright">
+    <span id="nclock" style="color:var(--g)">--:--:--</span>
+    <span id="ntemp" style="color:var(--a)">68.4°F</span>
+    <span style="color:var(--g)">● ONLINE</span>
+    <a class="ndown" href="Vajrakumar_navale_Vmware_Admin.pdf" download="Vajra_Navale_Resume.pdf" title="Download my resume as a PDF">DOWNLOAD CV</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="h-tag">◉ VMWARE ENGINEER · WINDOWS &amp; LINUX ADMIN · BANGALORE, INDIA</div>
+  <h1 class="h-name">VAJRAKUMAR NAVALE</h1>
+  <div class="h-sub">VMware Engineer | Windows &amp; Linux Admin</div>
+  <div class="h-pills">
+    <span class="hpill" data-tip="vSphere · ESXi · vCenter · vROPS · vxRail">VMware vSphere</span>
+    <span class="hpill" data-tip="NSX-T network virtualization &amp; micro-segmentation">vNSX-T</span>
+    <span class="hpill" data-tip="vSAN · Dell · HPE · Cisco storage models">vSAN / Storage</span>
+    <span class="hpill" data-tip="Windows &amp; Linux server admin · troubleshooting">Win &amp; Linux Admin</span>
+    <span class="hpill" data-tip="PowerShell CLI · Ansible automation">PowerShell / Ansible</span>
+    <span class="hpill" data-tip="HA · DRS · FT · DPM · vMotion · sMotion">HA · DRS · vMotion</span>
+    <span class="hpill" data-tip="ServiceNow · Grafana · Everest Snow · CISM">ITSM Tools</span>
+    <span class="hpill" data-tip="SDDC · EUC · ITIL · Performance Analysis">SDDC · ITIL · EUC</span>
+  </div>
+  <div class="h-stats">
+    <div class="hs"><div class="hled g"></div> OPEN TO WORK</div>
+    <div class="hs"><div class="hled b"></div> 5+ YRS EXPERIENCE</div>
+    <div class="hs"><div class="hled g"></div> AZURE ADMIN CERTIFIED</div>
+    <div class="hs"><div class="hled a"></div> ACCENTURE · INFOSYS</div>
+    <div class="hs"><div class="hled b"></div> Bangalore, India</div>
+  </div>
+</section>
+
+<div class="floor-lbl">[ DATACENTER — RACK ROOM A · CLICK SERVERS TO EXPAND · HOVER FOR INFO ]</div>
+
+<!-- ═══════════════════════════════════
+     DATACENTER RACK FLOOR
+═══════════════════════════════════ -->
+<div id="floor">
+
+  <!-- ══ RACK 01 — ABOUT ══ -->
+  <div class="rack" id="rack-0" style="animation-delay:0.1s">
+    <div class="rf">
+      <div class="rcap" onclick="tRack(0)" data-tip="Click to expand/collapse this rack">
+        <div class="rcap-name">RACK-01 // IDENTITY</div>
+        <div class="rcap-id">UNIT: ABOUT-ME · SN: VJN-2025-01</div>
+        <div class="rcap-hint">▼ CLICK TO ACCESS</div>
+      </div>
+      <div class="rnums"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span></div>
+      <div class="rbody">
+
+        <div class="us" onclick="tCard('c-kvm')" data-tip="Click to view engineer profile">
+          <div class="ear"><div class="screw"></div><div class="screw"></div></div>
+          <div class="leds"><div class="led g"></div><div class="led b"></div></div>
+          <div class="slbl">KVM · <b>PROFILE OVERVIEW</b></div>
+          <div class="sact"><div class="ab"></div><div class="ab"></div><div class="ab"></div></div>
+        </div>
+        <div class="rc open" id="c-kvm">
+          <div class="rch">WHO AM I</div>
+          <div class="ap"><strong>Results-driven VMware Administrator</strong> with 5+ years of experience managing virtualized environments and troubleshooting Linux and Windows servers.</div>
+          <div class="ap">Currently at <strong>Accenture, Bangalore</strong> (Aug 2024 – Present). Previously at <strong>Infosys Limited, Bangalore</strong> for ~4 years (Nov 2020 – Aug 2024).</div>
+          <div class="ap">Eager to contribute technical expertise to a dynamic organization that values <strong>innovation, continuous learning, and professional growth</strong>.</div>
+        </div>
+
+        <div class="up">
+          <div class="pp g"></div><div class="pp b"></div><div class="pp g"></div><div class="pp"></div>
+          <div class="pp a"></div><div class="pp g"></div><div class="pp b"></div><div class="pp"></div>
+          <div class="cabs">
+            <div class="cab" style="width:3px;height:11px;background:var(--b);"></div>
+            <div class="cab" style="width:3px;height:14px;background:var(--g);animation-delay:0.6s"></div>
+            <div class="cab" style="width:3px;height:9px;background:var(--a);animation-delay:1.1s"></div>
+          </div>
+        </div>
+
+        <div class="us" onclick="tCard('c-stats')" data-tip="Click to view key metrics">
+          <div class="ear"><div class="screw"></div><div class="screw"></div></div>
+          <div class="leds"><div class="led g"></div></div>
+          <div class="slbl">SRV · <b>KEY METRICS</b></div>
+          <div class="sact"><div class="ab"></div><div class="ab"></div><div class="ab"></div><div class="ab"></div></div>
+        </div>
+        <div class="rc" id="c-stats">
+          <div class="rch">SYSTEM STATS</div>
+          <div class="kv"><span class="kk">EXPERIENCE</span><span class="vv g">5+ YEARS</span></div>
+          <div class="kv"><span class="kk">CURRENT EMPLOYER</span><span class="vv b">ACCENTURE</span></div>
+          <div class="kv"><span class="kk">PREV EMPLOYER</span><span class="vv">INFOSYS LIMITED</span></div>
+          <div class="kv"><span class="kk">EDUCATION</span><span class="vv">BCA — JSS SMI UG&amp;PG</span></div>
+          <div class="kv"><span class="kk">LOCATION</span><span class="vv">BANGALORE, INDIA</span></div>
+          <div class="kv"><span class="kk">STATUS</span><span class="vv g">● OPEN TO WORK</span></div>
+        </div>
+
+        <div class="ublank"></div>
+
+        <div class="ust" data-tip="Drive bays = core competency areas — hover each">
+          <div class="drvs">
+            <div class="drv" data-tip="VMware vSphere — Expert"><div class="dled g"></div></div>
+            <div class="drv" data-tip="ESXi Host Mgmt — Expert"><div class="dled g"></div></div>
+            <div class="drv" data-tip="vCenter Servers — Expert"><div class="dled g"></div></div>
+            <div class="drv" data-tip="vROPS — Proficient"><div class="dled g"></div></div>
+            <div class="drv" data-tip="vSAN — Proficient"><div class="dled g"></div></div>
+            <div class="drv" data-tip="Windows Admin — Expert"><div class="dled g"></div></div>
+            <div class="drv" data-tip="Linux Admin — Expert"><div class="dled g"></div></div>
+            <div class="drv" data-tip="PowerShell — Proficient"><div class="dled g"></div></div>
+            <div class="drv" data-tip="Ansible — Proficient"><div class="dled a"></div></div>
+            <div class="drv" data-tip="Terraform — Learning"><div class="dled off"></div></div>
+          </div>
+          <div class="stlbl">SAS-SHELF · COMPETENCY ARRAY · 9×ACTIVE 1×LEARNING</div>
+        </div>
+
+      </div>
+      <div class="rfoot">
+        <span class="rserial">SN: RACK-01-VJN-IDENTITY</span>
+        <div class="rcasters"><div class="caster"></div><div class="caster"></div></div>
+      </div>
+    </div>
+    <div class="rnplate">▲ ABOUT ME</div>
+  </div>
+
+  <!-- ══ RACK 02 — SKILLS ══ -->
+  <div class="rack" id="rack-1" style="animation-delay:0.24s">
+    <div class="rf">
+      <div class="rcap" onclick="tRack(1)">
+        <div class="rcap-name">RACK-02 // SKILLS</div>
+        <div class="rcap-id">UNIT: TECH-MATRIX · SN: VJN-2025-02</div>
+        <div class="rcap-hint">▼ CLICK TO ACCESS</div>
+      </div>
+      <div class="rnums"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span></div>
+      <div class="rbody">
+
+        <div class="us" onclick="tCard('c-vm')" data-tip="Click to expand VMware platform skills">
+          <div class="ear"><div class="screw"></div><div class="screw"></div></div>
+          <div class="leds"><div class="led b"></div><div class="led g"></div></div>
+          <div class="slbl">SRV · <b>VMWARE PLATFORM</b></div>
+          <div class="sact"><div class="ab"></div><div class="ab"></div><div class="ab"></div><div class="ab"></div></div>
+        </div>
+        <div class="rc open" id="c-vm">
+          <div class="rch">VMWARE STACK</div>
+          <div class="sk"><div class="skl">vSphere/ESXi</div><div class="skt"><div class="skf" data-p="0.95"></div></div><div class="skp">95%</div></div>
+          <div class="sk"><div class="skl">vCenter Server</div><div class="skt"><div class="skf" data-p="0.93"></div></div><div class="skp">93%</div></div>
+          <div class="sk"><div class="skl">vROPS</div><div class="skt"><div class="skf" data-p="0.82"></div></div><div class="skp">82%</div></div>
+          <div class="sk"><div class="skl">vxRail</div><div class="skt"><div class="skf" data-p="0.78"></div></div><div class="skp">78%</div></div>
+          <div class="sk"><div class="skl">vSAN</div><div class="skt"><div class="skf" data-p="0.82"></div></div><div class="skp">82%</div></div>
+          <div class="sk"><div class="skl">vNSX-T</div><div class="skt"><div class="skf" data-p="0.75"></div></div><div class="skp">75%</div></div>
+          <div class="sk"><div class="skl">SDDC / EUC</div><div class="skt"><div class="skf" data-p="0.78"></div></div><div class="skp">78%</div></div>
+        </div>
+
+        <div class="usw" data-tip="Network switch — green=link up, blue=active traffic">
+          <div class="swps">
+            <div class="swp up"></div><div class="swp ac"></div><div class="swp up"></div>
+            <div class="swp up"></div><div class="swp ac"></div><div class="swp up"></div>
+            <div class="swp ac"></div><div class="swp up"></div><div class="swp"></div>
+            <div class="swp up"></div><div class="swp ac"></div><div class="swp up"></div>
+          </div>
+          <div class="swlbl"><span>SW-SKILLS-01</span><span>12P GbE MGMT</span></div>
+        </div>
+
+        <div class="us" onclick="tCard('c-win')" data-tip="Click to expand Windows &amp; Linux skills">
+          <div class="ear"><div class="screw"></div><div class="screw"></div></div>
+          <div class="leds"><div class="led b"></div><div class="led off"></div></div>
+          <div class="slbl">SRV · <b>WINDOWS &amp; LINUX</b></div>
+          <div class="sact"><div class="ab"></div><div class="ab"></div><div class="ab"></div></div>
+        </div>
+        <div class="rc" id="c-win">
+          <div class="rch">OS ADMIN</div>
+          <div class="sk"><div class="skl">Windows Admin</div><div class="skt"><div class="skf" data-p="0.90"></div></div><div class="skp">90%</div></div>
+          <div class="sk"><div class="skl">Linux Admin</div><div class="skt"><div class="skf" data-p="0.88"></div></div><div class="skp">88%</div></div>
+          <div class="sk"><div class="skl">PowerShell CLI</div><div class="skt"><div class="skf" data-p="0.82"></div></div><div class="skp">82%</div></div>
+          <div class="sk"><div class="skl">DNS / AD</div><div class="skt"><div class="skf" data-p="0.72"></div></div><div class="skp">72%</div></div>
+          <div class="sk"><div class="skl">Ansible</div><div class="skt"><div class="skf" data-p="0.76"></div></div><div class="skp">76%</div></div>
+        </div>
+
+        <div class="up">
+          <div class="pp a"></div><div class="pp g"></div><div class="pp b"></div><div class="pp"></div>
+          <div class="pp g"></div><div class="pp a"></div><div class="pp"></div><div class="pp g"></div>
+          <div class="cabs">
+            <div class="cab" style="width:3px;height:10px;background:var(--a);animation-delay:0.4s"></div>
+            <div class="cab" style="width:3px;height:13px;background:var(--b);animation-delay:1.2s"></div>
+          </div>
+        </div>
+
+        <div class="us" onclick="tCard('c-tools')" data-tip="Click to expand ITSM tools &amp; management skills">
+          <div class="ear"><div class="screw"></div><div class="screw"></div></div>
+          <div class="leds"><div class="led g"></div><div class="led off"></div></div>
+          <div class="slbl">SRV · <b>TOOLS &amp; MGMT</b></div>
+          <div class="sact"><div class="ab"></div><div class="ab"></div><div class="ab"></div></div>
+        </div>
+        <div class="rc" id="c-tools">
+          <div class="rch">ITSM / SOFT SKILLS</div>
+          <div class="sk"><div class="skl">ServiceNow</div><div class="skt"><div class="skf" data-p="0.88"></div></div><div class="skp">88%</div></div>
+          <div class="sk"><div class="skl">Grafana</div><div class="skt"><div class="skf" data-p="0.75"></div></div><div class="skp">75%</div></div>
+          <div class="sk"><div class="skl">Incident Mgmt</div><div class="skt"><div class="skf" data-p="0.90"></div></div><div class="skp">90%</div></div>
+          <div class="sk"><div class="skl">ITIL Framework</div><div class="skt"><div class="skf" data-p="0.82"></div></div><div class="skp">82%</div></div>
+          <div class="sk"><div class="skl">Perf Analysis</div><div class="skt"><div class="skf" data-p="0.85"></div></div><div class="skp">85%</div></div>
+          <div class="sk"><div class="skl">Microsoft Excel</div><div class="skt"><div class="skf" data-p="0.78"></div></div><div class="skp">78%</div></div>
+        </div>
+
+      </div>
+      <div class="rfoot">
+        <span class="rserial">SN: RACK-02-VJN-SKILLS</span>
+        <div class="rcasters"><div class="caster"></div><div class="caster"></div></div>
+      </div>
+    </div>
+    <div class="rnplate">▲ TECH SKILLS</div>
+  </div>
+
+  <!-- ══ RACK 03 — EXPERIENCE ══ -->
+  <div class="rack" id="rack-2" style="animation-delay:0.38s">
+    <div class="rf">
+      <div class="rcap" onclick="tRack(2)">
+        <div class="rcap-name">RACK-03 // EXPERIENCE</div>
+        <div class="rcap-id">UNIT: WORK-HISTORY · SN: VJN-2025-03</div>
+        <div class="rcap-hint">▼ CLICK TO ACCESS</div>
+      </div>
+      <div class="rnums"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span></div>
+      <div class="rbody">
+
+        <div class="us" onclick="openModal('job1')" data-tip="Click to view full Accenture role — opens modal">
+          <div class="ear"><div class="screw"></div><div class="screw"></div></div>
+          <div class="leds"><div class="led g"></div><div class="led b"></div><div class="led g"></div></div>
+          <div class="slbl">NODE-01 · <b>CURRENT ROLE</b></div>
+          <div class="sact"><div class="ab"></div><div class="ab"></div><div class="ab"></div><div class="ab"></div></div>
+        </div>
+        <div class="rc open" id="c-j1">
+          <div class="rch">ROLE-01 // ACTIVE</div>
+          <div class="tle">
+            <div class="tlp">AUG 2024 — PRESENT</div>
+            <div class="tlr">VMware Engineer</div>
+            <div class="tlc">Accenture · Bangalore</div>
+            <div class="tlb">Administered and maintained Linux/Windows servers, leveraging ServiceNow and Grafana for incident management and monitoring</div>
+            <div class="tlb">Managed Ansible automation for configuration management and deployment, reducing manual errors and improving operational efficiency</div>
+            <div class="tlb">Automated routine IT tasks using PowerShell CLI, streamlining server lifecycle operations including maintenance mode, patching, and controlled restarts</div>
+            <div class="tlb">Worked on Dell, vSAN, and iDRAC infrastructure; coordinated with vendors for hardware issue resolution and repairs</div>
+            <div class="tlb">Supported infrastructure migration by leading knowledge transfer, system handover, and smooth transition of operations</div>
+            <div class="tlb">Trained and mentored colleagues on virtualization concepts and tools, fostering collaborative problem-solving</div>
+            <div class="tlb">Generated operational research reports and analysis for executive review, aiding data-driven decision-making</div>
+          </div>
+        </div>
+
+        <div class="ust" data-tip="Drive bays = years of experience per technology — hover each">
+          <div class="drvs">
+            <div class="drv" data-tip="VMware: 5 years"><div class="dled g"></div></div>
+            <div class="drv" data-tip="Windows: 5 years"><div class="dled g"></div></div>
+            <div class="drv" data-tip="Linux: 4 years"><div class="dled g"></div></div>
+            <div class="drv" data-tip="vSAN: 3 years"><div class="dled g"></div></div>
+            <div class="drv" data-tip="vROPS: 3 years"><div class="dled g"></div></div>
+            <div class="drv" data-tip="NSX-T: 2 years"><div class="dled g"></div></div>
+            <div class="drv" data-tip="Ansible: 1 year"><div class="dled a"></div></div>
+            <div class="drv" data-tip="Azure: growing"><div class="dled a"></div></div>
+          </div>
+          <div class="stlbl">TECH-HISTORY-SHELF · 6×EXPERT 2×GROWING</div>
+        </div>
+
+        <div class="us" onclick="openModal('job2')" data-tip="Click to view full Infosys role — opens modal">
+          <div class="ear"><div class="screw"></div><div class="screw"></div></div>
+          <div class="leds"><div class="led b"></div><div class="led off"></div></div>
+          <div class="slbl">NODE-02 · <b>PREV ROLE</b></div>
+          <div class="sact"><div class="ab"></div><div class="ab"></div><div class="ab"></div></div>
+        </div>
+        <div class="rc" id="c-j2">
+          <div class="rch">ROLE-02 // ARCHIVED</div>
+          <div class="tle">
+            <div class="tlp">NOV 2020 — AUG 2024</div>
+            <div class="tlr">VMware Admin / Systems Engineer</div>
+            <div class="tlc">Infosys Limited · Bangalore</div>
+            <div class="tlb">ESXi/ESX Host, Datastore, Cluster &amp; vSAN perf</div>
+            <div class="tlb">Snapshot mgmt · vCenter alarms · VM config</div>
+            <div class="tlb">HA · DRS · FT · DPM — deployed &amp; managed</div>
+            <div class="tlb">HPE · Cisco models · ILO &amp; KVM console</div>
+          </div>
+        </div>
+
+        <div class="up">
+          <div class="pp g"></div><div class="pp b"></div><div class="pp"></div><div class="pp g"></div>
+          <div class="pp a"></div><div class="pp g"></div><div class="pp b"></div><div class="pp"></div>
+          <div class="cabs">
+            <div class="cab" style="width:3px;height:12px;background:var(--g);animation-delay:0.8s"></div>
+            <div class="cab" style="width:3px;height:8px;background:var(--b);animation-delay:1.5s"></div>
+            <div class="cab" style="width:3px;height:14px;background:var(--r);animation-delay:0.3s"></div>
+          </div>
+        </div>
+
+        <div class="us" onclick="openModal('edu')" data-tip="Click to view education details">
+          <div class="ear"><div class="screw"></div><div class="screw"></div></div>
+          <div class="leds"><div class="led off"></div><div class="led b"></div></div>
+          <div class="slbl">SRV · <b>EDUCATION</b></div>
+        </div>
+        <div class="rc" id="c-edu">
+          <div class="rch">EDUCATION</div>
+          <div class="tle">
+            <div class="tlp">AUG 2017 — OCT 2020</div>
+            <div class="tlr">Bachelor of Computer Application</div>
+            <div class="tlc">JSS SMI UG &amp; PG Studies · Dharwad</div>
+            <div class="tlb">Computer Science fundamentals &amp; networking</div>
+            <div class="tlb">Foundation for VMware &amp; infrastructure career</div>
+          </div>
+        </div>
+
+        <div class="ublank"></div>
+
+      </div>
+      <div class="rfoot">
+        <span class="rserial">SN: RACK-03-VJN-EXP</span>
+        <div class="rcasters"><div class="caster"></div><div class="caster"></div></div>
+      </div>
+    </div>
+    <div class="rnplate">▲ EXPERIENCE</div>
+  </div>
+
+  <!-- ══ RACK 04 — CERTS & PROJECTS ══ -->
+  <div class="rack" id="rack-3" style="animation-delay:0.52s">
+    <div class="rf">
+      <div class="rcap" onclick="tRack(3)">
+        <div class="rcap-name">RACK-04 // CERTS &amp; PROJECTS</div>
+        <div class="rcap-id">UNIT: ACHIEVEMENTS · SN: VJN-2025-04</div>
+        <div class="rcap-hint">▼ CLICK TO ACCESS</div>
+      </div>
+      <div class="rnums"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span></div>
+      <div class="rbody">
+
+        <div class="us" onclick="tCard('c-certs')" data-tip="Click to view certifications">
+          <div class="ear"><div class="screw"></div><div class="screw"></div></div>
+          <div class="leds"><div class="led g"></div><div class="led g"></div><div class="led b"></div></div>
+          <div class="slbl">SRV · <b>CERTIFICATIONS</b></div>
+          <div class="sact"><div class="ab"></div><div class="ab"></div><div class="ab"></div></div>
+        </div>
+        <div class="rc open" id="c-certs">
+          <div class="rch">ACTIVE CERTS & COURSES</div>
+          <div class="cc" onclick="openModal('cert1')" data-tip="Microsoft Azure Admin — click for details">
+            <div class="cdot"></div><span class="cn">Azure Administrator Associate</span>
+          </div>
+          <div class="cc" onclick="openModal('cert2')" data-tip="Internal VMware vSphere course — click for details">
+            <div class="cdot"></div><span class="cn">VMware vSphere (Course)</span>
+          </div>
+          <div class="cc" onclick="openModal('cert3')" data-tip="PowerBI course — click for details">
+            <div class="cdot"></div><span class="cn">PowerBI (Course)</span>
+          </div>
+          <div class="cc" onclick="openModal('cert4')" data-tip="PowerAutomation course — click for details">
+            <div class="cdot"></div><span class="cn">PowerAutomation (Course)</span>
+          </div>
+          <div class="cc" data-tip="ITIL Foundation — in progress">
+            <div class="cdot" style="background:var(--a);box-shadow:var(--glow-a)"></div>
+            <span class="cn">VMware (Certificate In Progress)</span>
+          </div>
+        </div>
+
+        <div class="ust" data-tip="NVMe shelf — each bay = one certification/achievement">
+          <div class="drvs">
+            <div class="drv" data-tip="Azure Admin Associate — ACTIVE"><div class="dled g"></div></div>
+            <div class="drv" data-tip="VMware vSphere Internal — ACTIVE"><div class="dled g"></div></div>
+            <div class="drv" data-tip="ITIL Foundation — IN PROGRESS"><div class="dled a"></div></div>
+            <div class="drv" data-tip="VCP-DCV — Target"><div class="dled off"></div></div>
+            <div class="drv" data-tip="RHCSA — Target"><div class="dled off"></div></div>
+          </div>
+          <div class="stlbl">NVMe-CERT-SHELF · 2×ACTIVE 1×IN-PROGRESS 2×TARGET</div>
+        </div>
+
+        <div class="us" onclick="tCard('c-proj')" data-tip="Click to expand key project highlights">
+          <div class="ear"><div class="screw"></div><div class="screw"></div></div>
+          <div class="leds"><div class="led b"></div><div class="led a"></div></div>
+          <div class="slbl">SRV · <b>KEY PROJECTS</b></div>
+          <div class="sact"><div class="ab"></div><div class="ab"></div><div class="ab"></div><div class="ab"></div></div>
+        </div>
+        <div class="rc" id="c-proj">
+          <div class="rch">PROJECT LOG</div>
+          <div class="pe" onclick="openModal('proj1')">
+            <div class="pn">▶ Ansible Automation Rollout</div>
+            <div class="pd">Administered Ansible server for config mgmt &amp; deployment — reduced manual errors</div>
+            <div class="ptgs"><span class="ptg">Ansible</span><span class="ptg">Automation</span><span class="ptg">Linux</span></div>
+          </div>
+          <div class="pe" onclick="openModal('proj2')">
+            <div class="pn">▶ Infrastructure Transition &amp; Migration</div>
+            <div class="pd">Knowledge transfer, system handover, smooth migration of infra operations</div>
+            <div class="ptgs"><span class="ptg">Migration</span><span class="ptg">Handover</span><span class="ptg">ITSM</span></div>
+          </div>
+          <div class="pe" onclick="openModal('proj3')">
+            <div class="pn">▶ vSAN Performance Tuning</div>
+            <div class="pd">ESXi/ESX host, datastore, cluster, vSAN perf issue analysis &amp; RCA at Infosys</div>
+            <div class="ptgs"><span class="ptg">vSAN</span><span class="ptg">ESXi</span><span class="ptg">RCA</span></div>
+          </div>
+          <div class="pe" onclick="openModal('proj4')">
+            <div class="pn">▶ VM Lifecycle Management</div>
+            <div class="pd">CPU/RAM resize, NIC/drive add, P2V, vMotion, sMotion, server launching &amp; de-launching</div>
+            <div class="ptgs"><span class="ptg">vMotion</span><span class="ptg">P2V</span><span class="ptg">Lifecycle</span></div>
+          </div>
+        <div class="pe" onclick="openModal('proj5')">
+            <div class="pn">▶ ServiceNow &amp PowerAutomation</div>
+            <div class="pd">Created dashboards, that was useful to the team to track/analysis the incidentc</div>
+	          <div class="pd">Build PowertAutomations to automate the process</div>
+            <div class="ptgs"><span class="ptg">ServiceNow</span><span class="ptg">PowerAutomation</span><span class="ptg">PowerBI</span></div>
+          </div>
+        </div>
+
+        <div class="up">
+          <div class="pp g"></div><div class="pp b"></div><div class="pp g"></div><div class="pp a"></div>
+          <div class="pp g"></div><div class="pp b"></div><div class="pp"></div><div class="pp g"></div>
+          <div class="cabs">
+            <div class="cab" style="width:3px;height:11px;background:var(--g);animation-delay:0.6s"></div>
+            <div class="cab" style="width:3px;height:8px;background:var(--a);animation-delay:1.4s"></div>
+          </div>
+        </div>
+
+      </div>
+      <div class="rfoot">
+        <span class="rserial">SN: RACK-04-VJN-CERTS</span>
+        <div class="rcasters"><div class="caster"></div><div class="caster"></div></div>
+      </div>
+    </div>
+    <div class="rnplate">▲ CERTS &amp; PROJECTS</div>
+  </div>
+
+  <!-- ══ RACK 05 — CONTACT ══ -->
+  <div class="rack" id="rack-4" style="animation-delay:0.66s; align-self:flex-start;">
+    <div class="rf">
+      <div class="rcap" onclick="tRack(4)">
+        <div class="rcap-name">RACK-05 // CONTACT</div>
+        <div class="rcap-id">UNIT: COMMS-MGT · SN: VJN-2025-05</div>
+        <div class="rcap-hint">▼ CLICK TO ACCESS</div>
+      </div>
+      <div class="rnums"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span></div>
+      <div class="rbody" style="min-height:360px;">
+
+        <div class="usw" data-tip="Uplink switch — all comms ports active">
+          <div class="swps">
+            <div class="swp up"></div><div class="swp ac"></div><div class="swp up"></div>
+            <div class="swp up"></div><div class="swp up"></div><div class="swp ac"></div>
+            <div class="swp up"></div><div class="swp ac"></div><div class="swp up"></div>
+            <div class="swp ac"></div><div class="swp up"></div><div class="swp up"></div>
+          </div>
+          <div class="swlbl"><span>COMMS-FW-01</span><span>12P UPLINK</span></div>
+        </div>
+
+        <div class="us" onclick="tCard('c-cont')" data-tip="Click to view contact channels">
+          <div class="ear"><div class="screw"></div><div class="screw"></div></div>
+          <div class="leds"><div class="led g"></div><div class="led b"></div></div>
+          <div class="slbl">SRV · <b>CONTACT CHANNELS</b></div>
+          <div class="sact"><div class="ab"></div><div class="ab"></div><div class="ab"></div></div>
+        </div>
+        <div class="rc open" id="c-cont">
+          <div class="rch">REACH OUT</div>
+          <div class="ce"><span class="ci">✉</span><div class="cv"><a href="mailto:navalevajrakumar@gmail.com">navalevajrakumar@gmail.com</a></div></div>
+          <div class="ce"><span class="ci">📞</span><div class="cv"><a href="tel:+919148285297">+91 9148285297</a></div></div>
+          <div class="ce"><span class="ci">in</span><div class="cv"><a href="https://linkedin.com/in/vajrakumar-navale" target="_blank">linkedin.com/in/vajrakumar-navale</a></div></div>
+          <div class="ce"><span class="ci">📍</span><div class="cv">Bangalore, India · Open to Relocation</div></div>
+        </div>
+
+        <div class="ublank"></div>
+
+        <div class="us" onclick="tCard('c-avail')" data-tip="Availability and work preferences">
+          <div class="ear"><div class="screw"></div><div class="screw"></div></div>
+          <div class="leds"><div class="led a"></div></div>
+          <div class="slbl">SRV · <b>AVAILABILITY</b></div>
+        </div>
+        <div class="rc" id="c-avail">
+          <div class="rch">STATUS</div>
+          <div class="kv"><span class="kk">STATUS</span><span class="vv g">● OPEN TO WORK</span></div>
+          <div class="kv"><span class="kk">PREF ROLE</span><span class="vv b">VMWARE / INFRA ENG</span></div>
+          <div class="kv"><span class="kk">WORK TYPE</span><span class="vv">FULL-TIME / CONTRACT</span></div>
+          <div class="kv"><span class="kk">NATIONALITY</span><span class="vv">INDIAN</span></div>
+          <div class="kv"><span class="kk">LANGUAGES</span><span class="vv a">EN · KN · HI · MR</span></div>
+        </div>
+
+        <div class="up">
+          <div class="pp g"></div><div class="pp g"></div><div class="pp b"></div><div class="pp g"></div>
+          <div class="pp a"></div><div class="pp g"></div><div class="pp b"></div><div class="pp g"></div>
+          <div class="cabs">
+            <div class="cab" style="width:3px;height:13px;background:var(--g);animation-delay:0.5s"></div>
+            <div class="cab" style="width:3px;height:9px;background:var(--b);animation-delay:1.3s"></div>
+          </div>
+        </div>
+
+      </div>
+      <div class="rfoot">
+        <span class="rserial">SN: RACK-05-VJN-CONTACT</span>
+        <div class="rcasters"><div class="caster"></div><div class="caster"></div></div>
+      </div>
+    </div>
+    <div class="rnplate">▲ CONTACT</div>
+  </div>
+
+</div><!-- /#floor -->
+
+<!-- CABLE TRAY -->
+<div id="ctray">
+  <div class="tray"><div class="tc" style="width:52px;background:var(--b)"></div><div class="tc" style="width:33px;background:var(--g);animation-delay:0.6s"></div><div class="tc" style="width:22px;background:var(--a);animation-delay:1.1s"></div></div>
+  <div class="tray"><div class="tc" style="width:44px;background:var(--g);animation-delay:0.3s"></div><div class="tc" style="width:58px;background:var(--b);animation-delay:0.9s"></div></div>
+  <div class="tray"><div class="tc" style="width:38px;background:var(--b);animation-delay:0.2s"></div><div class="tc" style="width:28px;background:var(--a);animation-delay:1.2s"></div><div class="tc" style="width:20px;background:var(--g);animation-delay:0.7s"></div></div>
+  <div class="tray"><div class="tc" style="width:48px;background:var(--g);animation-delay:0.4s"></div><div class="tc" style="width:34px;background:var(--b);animation-delay:1s"></div></div>
+  <div class="tray"><div class="tc" style="width:40px;background:var(--b);animation-delay:0.8s"></div><div class="tc" style="width:26px;background:var(--g);animation-delay:1.4s"></div></div>
+</div>
+
+<!-- MODAL -->
+<div id="mo" onclick="cmoOvl(event)">
+  <div id="mb">
+    <div class="mc">
+      <div class="mt" id="mt">DETAIL VIEW</div>
+      <button class="mx" onclick="cmo()">✕</button>
+    </div>
+    <div class="mbody" id="mbody"></div>
+  </div>
+</div>
+
+<!-- TERMINAL BUTTON -->
+<button id="tbtn" onclick="tTerm()" title="Open terminal — try 'help'">⌨</button>
+
+<!-- TERMINAL -->
+<div id="term">
+  <div class="tcap">
+    <div class="tdots">
+      <div class="tdot r" onclick="cTerm()"></div>
+      <div class="tdot a"></div>
+      <div class="tdot g"></div>
+    </div>
+    <span>vajra@infra-vm-01:~$</span>
+    <span style="color:var(--dim)">bash v5.1.16</span>
+  </div>
+  <div id="tout"></div>
+  <div class="tiw">
+    <span class="tpr">vajra@infra-vm-01:~$&nbsp;</span>
+    <input id="tinput" type="text" autocomplete="off" spellcheck="false" placeholder="type 'help'">
+  </div>
+</div>
+
+<!-- NOC BAR -->
+<div id="noc">
+  <div class="ns">RACK-ROOM-A&nbsp;·&nbsp;<span class="nv">5 RACKS ONLINE</span></div>
+  <div class="ns">TEMP:&nbsp;<span class="na" id="ntemp2">68.4°F</span></div>
+  <div class="ns">PWR:&nbsp;<span class="nv" id="npwr">2.4kW</span></div>
+  <div class="ns">SLA:&nbsp;<span class="nv">99.9%</span></div>
+  <div class="nticker">
+    <div class="ntki">
+      <span class="nti">VMware vSphere · <span>CLUSTER HEALTH OK</span></span>
+      <span class="nti">vSAN Dell Nodes · <span>ALL HEALTHY · 0 ALERTS</span></span>
+      <span class="nti">vROPS · <span>MONITORING ACTIVE</span></span>
+      <span class="nti">Ansible Server · <span>CONFIG MGMT RUNNING · OK</span></span>
+      <span class="nti">ServiceNow · <span>INCIDENT QUEUE: 3 OPEN</span></span>
+      <span class="nti">HA / DRS · <span>ENABLED · BALANCED · OK</span></span>
+      <span class="nti">Grafana · <span>ALL DASHBOARDS LIVE</span></span>
+      <span class="nti">iDRAC / ILO · <span>HARDWARE HEALTH GREEN</span></span>
+      <span class="nti">VMware vSphere · <span>CLUSTER HEALTH OK</span></span>
+      <span class="nti">vSAN Dell Nodes · <span>ALL HEALTHY · 0 ALERTS</span></span>
+      <span class="nti">vROPS · <span>MONITORING ACTIVE</span></span>
+      <span class="nti">Ansible Server · <span>CONFIG MGMT RUNNING · OK</span></span>
+      <span class="nti">ServiceNow · <span>INCIDENT QUEUE: 3 OPEN</span></span>
+      <span class="nti">HA / DRS · <span>ENABLED · BALANCED · OK</span></span>
+      <span class="nti">Grafana · <span>ALL DASHBOARDS LIVE</span></span>
+      <span class="nti">iDRAC / ILO · <span>HARDWARE HEALTH GREEN</span></span>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
